@@ -1,10 +1,10 @@
-print("Shopping Bill")
+import sys
 
-shoes = float(input("Enter shoes price: "))
-clothes = float(input("Enter clothes price: "))
-smartphone = float(input("Enter smartphone price: "))
-smartwatch = float(input("Enter smartwatch price: "))
-speaker = float(input("Enter Bluetooth speaker price: "))
+shoes = sys.argv[1]
+clothes = sys.argv[2]   
+smartphone = sys.argv[3]
+smartwatch = sys.argv[4]
+speaker = sys.argv[5]
 
 total = shoes + clothes + smartphone + smartwatch + speaker
 
