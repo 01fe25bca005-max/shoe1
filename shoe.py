@@ -5,8 +5,7 @@ clothes = sys.argv[2]
 smartphone = sys.argv[3]
 smartwatch = sys.argv[4]
 speaker = sys.argv[5]
-
-total = shoes + clothes + smartphone + smartwatch + speaker
+total = int(shoes) + int(clothes) + int(smartphone) + int(smartwatch) + int(speaker)
 
 print("\n----- Shopping Bill -----")
 print("Shoes:", shoes)
